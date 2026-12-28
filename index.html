@@ -2,55 +2,88 @@
 <html lang="ko">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>♡ Kotoha ♡</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff4f8">
+<meta name="description" content="Kotoha의 귀엽고 사랑스러운 작은 공간">
+<title>Kotoha ♡ My Little World</title>
 <style>
-:root{--pink:#f7cfe0;--lav:#e9ddfa;--ink:#70556b;--white:#fffafd}
-*{box-sizing:border-box}
-body{margin:0;font-family:"Segoe UI","Malgun Gothic",sans-serif;color:var(--ink);background:linear-gradient(135deg,#fff5fa,#f7f0ff);line-height:1.7}
-header{text-align:center;padding:76px 20px 58px;background:linear-gradient(135deg,#f9d9e8,#e9ddfa)}
-h1{font-size:clamp(2.6rem,8vw,4.5rem);margin:0;color:#a65d87;letter-spacing:2px}
-.subtitle{font-size:1.15rem;margin:8px 0 14px}
-.tags{letter-spacing:2px;font-size:.85rem}
-main{max-width:900px;margin:34px auto;padding:0 18px}
-section{background:rgba(255,255,255,.82);border:1px solid #f2dce9;border-radius:22px;padding:26px;margin:20px 0;box-shadow:0 8px 24px #cdaec51c}
-h2{color:#b36d96;margin-top:0}
-.videos{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
-iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:14px}
-a{color:#a65d87;text-decoration:none}a:hover{text-decoration:underline}
-.social{display:inline-block;background:#fbe5ef;padding:10px 18px;border-radius:999px;margin:5px}
-footer{text-align:center;padding:30px;color:#a77b99}
+:root{--rose:#bd6d91;--muted:#967f8b;--line:#f2dce6;--ink:#604b57}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif;background:radial-gradient(circle at 8% 12%,#ffe2ed 0 2px,transparent 3px),radial-gradient(circle at 92% 25%,#e9e2ff 0 3px,transparent 4px),linear-gradient(145deg,#fff8fb,#fffaf4 58%,#f8f4ff);background-size:40px 40px,54px 54px,auto;min-height:100vh}
+a{color:inherit;text-decoration:none}.wrap{width:min(1020px,calc(100% - 32px));margin:auto}
+header{padding:24px 0 12px}.nav{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:14px 18px;border:1px solid white;border-radius:22px;background:#ffffffd9;backdrop-filter:blur(12px);box-shadow:0 8px 28px #d99ab51c}
+.brand{font-weight:900;color:var(--rose);letter-spacing:.4px}.links{display:flex;gap:18px;color:var(--muted);font-size:13px}.links a:hover{color:var(--rose)}
+.hero{text-align:center;padding:72px 16px 58px}.sparkle{color:#f4abc7;font-size:22px;letter-spacing:12px}.eyebrow{display:inline-block;margin:15px 0 10px;padding:7px 14px;border-radius:99px;background:white;color:var(--rose);border:1px solid var(--line);font-size:11px;letter-spacing:1.2px}
+h1{margin:4px 0 12px;font-size:clamp(48px,9vw,78px);line-height:1.08;color:var(--rose);letter-spacing:-2px}.hero p{color:var(--muted);line-height:1.95;margin:auto;max-width:480px}
+.btn{display:inline-block;margin-top:25px;padding:12px 22px;border-radius:99px;color:white;background:linear-gradient(120deg,#f3a9c4,#c9a9ed);box-shadow:0 8px 18px #d69cbd44;font-size:14px;font-weight:700}
+.section{padding:24px 0 42px}.section-title{text-align:center;margin-bottom:22px}.section-title small{color:#c18aa2;letter-spacing:2px;font-size:10px}h2{margin:7px 0 0;font-size:25px;color:#81576b}
+.about{display:grid;grid-template-columns:1fr 1.5fr;gap:18px}.art{min-height:220px;border-radius:24px;display:grid;place-items:center;background:linear-gradient(145deg,#ffe4ef,#eee8ff);font-size:78px;border:1px solid white}
+.copy,.card{background:#ffffffdf;border:1px solid white;border-radius:24px;box-shadow:0 10px 30px #bd8ca51a}.copy{padding:28px}.copy p,.card p{color:var(--muted);font-size:14px;line-height:1.9}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{padding:23px;min-height:158px}.emoji{font-size:26px}.card h3{margin:12px 0 6px;font-size:16px}.card p{font-size:13px;margin:0}
+.note{text-align:center;padding:29px;border-radius:24px;background:#fff7fb;border:1px dashed #e9bfd1;color:#9b6b81;line-height:1.9}
+footer{text-align:center;padding:34px 10px 42px;color:#ad91a0;font-size:12px}.tiny{color:#d69bb4}
+@media(max-width:700px){.links{gap:10px;font-size:12px}.nav{padding:12px 14px}.grid{grid-template-columns:1fr}.about{grid-template-columns:1fr}.hero{padding-top:58px}}
+
+.video-frame{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:16px;background:#f7eaf0;margin-top:14px}
+.video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 </style>
 </head>
 <body>
-<header>
-  <h1>♡ Kotoha ♡</h1>
-  <div class="subtitle">Welcome to my Singing World</div>
-  <div class="tags">UTAITE · COVER SINGER · MUSIC</div>
-</header>
-<main>
-  <section>
-    <h2>♡ About Me</h2>
-    <p>こんにちは！Kotohaの歌の空間に来てくれてありがとう. 🎀</p>
-    <p>こちらで、私が歌ったカバー曲や音楽に関する情報をご覧いただけます。.</p>
-  </section>
-  <section>
-    <h2>♪ YouTube Covers</h2>
-    <div class="videos">
-      <iframe src="https://www.youtube-nocookie.com/embed/evr5XdoLFak" title="Kotoha YouTube cover 1" allowfullscreen></iframe>
-      <iframe src="https://www.youtube-nocookie.com/embed/yRoVqasSBRQ" title="Kotoha YouTube cover 2" allowfullscreen></iframe>
-    </div>
-  </section>
-  <section>
-    <h2>♡ Follow Me</h2>
-    <p>Instagramでも会いましょう！</p>
-    <a class="social" href="https://www.instagram.com/kotohachan222/" target="_blank" rel="noopener">Instagram @kotohachan222</a>
-  </section>
-  <section style="text-align:center">
-    <h2>Thank you for listening ♡</h2>
-    <p>これからも、ことのの歌をたくさん聴いてください。</p>
-  </section>
+<header class="wrap"><nav class="nav" aria-label="메인 메뉴">
+<a class="brand" href="#home">♡ Kotoha</a>
+<div class="links"><a href="#about">소개</a><a href="#favorites">좋아하는 것</a><a href="#social">SNS</a><a href="#memo">메모</a></div>
+</nav></header>
+<main class="wrap">
+<section class="hero" id="home">
+<div class="sparkle">✧ ˚ · . ✧</div><span class="eyebrow">WELCOME TO MY LITTLE WORLD</span>
+<h1>Kotoha ♡</h1>
+<p>작고 반짝이는 순간들을 모아두는 곳.<br>여기는 나만의 귀엽고 자유로운 공간이야!</p>
+<a class="btn" href="#about">내 공간 구경하기　✿</a>
+</section>
+<section class="section" id="about">
+<div class="section-title"><small>A LITTLE ABOUT ME</small><h2>안녕, 반가워! 🌷</h2></div>
+<div class="about"><div class="art" aria-label="꽃 그림">🌸</div><div class="copy">
+<h3>이곳은 Kotoha의 작은 방</h3>
+<p>취향, 일상, 좋아하는 것들을 자유롭게 기록하는 개인 홈페이지야. 마음에 드는 사진이나 문장으로 천천히 채워 봐!</p>
+<p>오늘의 기분: <strong>말랑말랑하고 포근하게 ☁️</strong></p>
+</div></div>
+</section>
+<section class="section" id="favorites">
+<div class="section-title"><small>MY FAVORITE THINGS</small><h2>내가 좋아하는 것들</h2></div>
+<div class="grid">
+<article class="card"><div class="emoji">🎀</div><h3>예쁜 것</h3><p>마음을 몽글몽글하게 만드는 색과 소품들.</p></article>
+<article class="card"><div class="emoji">🍰</div><h3>달콤한 순간</h3><p>작은 행복을 발견하고 오래 기억하기.</p></article>
+<article class="card"><div class="emoji">🌙</div><h3>나만의 시간</h3><p>좋아하는 음악과 함께 쉬어 가는 시간.</p></article>
+</div></section>
+
+<section class="section" id="social">
+<div class="section-title"><small>LET'S CONNECT</small><h2>Kotoha의 SNS & Cover 🎧</h2></div>
+<div class="grid">
+<article class="card">
+<div class="emoji">📸</div><h3>Instagram</h3>
+<p>인스타그램에서 Kotoha를 만나 봐!</p>
+<a class="btn" href="https://www.instagram.com/kotohachan222/" target="_blank" rel="noopener noreferrer">인스타그램 구경하기 ↗</a>
+</article>
+<article class="card" style="grid-column:span 2">
+<div class="emoji">🎤</div><h3>YouTube Cover</h3>
+<p>Kotoha의 커버 영상 ♡ 아래에서 바로 감상해 봐!</p>
+<div class="video-frame">
+<iframe src="https://www.youtube-nocookie.com/embed/evr5XdoLFak" title="Kotoha YouTube cover video" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+<p><a href="https://youtu.be/evr5XdoLFak" target="_blank" rel="noopener noreferrer">유튜브에서 영상 보기 ↗</a></p>
+<div class="divider" style="height:1px;background:#f2dce6;margin:18px 0"></div>
+<p><strong>두 번째 커버 영상 ♡</strong></p>
+<div class="video-frame">
+<iframe src="https://www.youtube-nocookie.com/embed/yRoVqasSBRQ" title="Kotoha second YouTube cover video" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+<p><a href="https://youtu.be/yRoVqasSBRQ" target="_blank" rel="noopener noreferrer">유튜브에서 두 번째 영상 보기 ↗</a></p>
+</article>
+</div>
+</section>
+<section class="section" id="memo">
+<div class="section-title"><small>MY NOTE</small><h2>오늘의 작은 메모</h2></div>
+<div class="note">“나만의 속도로, 나만의 색깔로.”<br><span class="tiny">♡ 이곳에 오늘의 일기나 하고 싶은 말을 적어 봐 ♡</span></div>
+</section>
 </main>
-<footer>Made with ♡ for Kotoha</footer>
-</body>
-</html>
+<footer>Made with ♡ by Kotoha<br><span class="tiny">✧ have a lovely day ✧</span></footer>
+</body></html>
